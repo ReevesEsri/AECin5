@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081b2f">
+  <meta name="description" content="Explore GIS for AEC in 5 min episodes, grouped by season.">
+  <title>GIS for AEC in 5 min | Video Library</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <div class="hero-top"><span class="brand-mark"><span class="diamond">◈</span> GIS FOR AEC</span><span class="series-pill">THE 5-MINUTE SERIES <span class="pill-dot"></span></span></div>
+      <div class="hero-layout">
+        <div><p class="eyebrow" id="eyebrow">THE VIDEO COLLECTION</p><h1>Big ideas.<br><span>Five minutes.</span></h1><p class="intro">Practical GIS techniques, integrations, and ideas for architecture, engineering, and construction.</p></div>
+        <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="map-lines"></div><span class="hero-badge">AEC<span> / 5</span></span></div>
+      </div>
+      <nav class="season-nav" id="season-nav" aria-label="Select season"></nav>
+    </header>
+    <section class="catalog" aria-labelledby="section-title">
+      <div class="section-head"><div><div class="section-overline" id="season-caption">VIDEO LIBRARY <span class="line"></span></div><h2 id="section-title">Season 4 <span class="year-marker">2026</span></h2><p id="section-subtitle" class="section-subtitle">Explore the episode collection.</p></div><div class="count-block"><span class="count-number" id="episode-count">—</span><span class="count-label">EPISODES SHOWN</span></div></div>
+      <div class="toolbar"><label class="search-box"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="10.8" cy="10.8" r="6.8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="sr-only">Search episodes</span><input id="search" type="search" placeholder="Search episodes, topics, tools…" autocomplete="off"></label><a id="playlist-link" class="playlist-button" href="#" target="_blank" rel="noopener noreferrer">Original playlist <span aria-hidden="true">↗</span></a></div>
+      <div id="status-banner" class="status-banner" role="status" hidden></div>
+      <div id="video-grid" class="video-grid" aria-live="polite"></div>
+      <div id="empty-state" class="empty-state" hidden><span class="empty-symbol">◎</span><h3>Nothing matches that search</h3><p>Try another topic or clear your search.</p></div>
+    </section>
+    <footer class="site-footer"><div><span class="footer-logo">◈</span> GIS for AEC in 5 min <span class="footer-sep">/</span> Video Library</div><span>Video content via Esri MediaSpace</span></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "collection_title": "GIS for AEC in 5 min",
+  "api_base_url": "https://www.kaltura.com/api_v3",
+  "kaltura_partner_id": null,
+  "seasons": [
+    {
+      "id": "4", "label": "Season 4", "year": "2026", "accent": "#2dd4bf",
+      "playlist_url": "https://mediaspace.esri.com/playlist/dedicated/238782063/1_n2jyd4hg/1_0vr9x3ea"
+    },
+    {
+      "id": "3", "label": "Season 3", "year": null, "accent": "#85a4ff",
+      "playlist_url": "https://mediaspace.esri.com/playlist/dedicated/238782063/1_09b2sppa/1_4fbkhubl"
+    },
+    {
+      "id": "2", "label": "Season 2", "year": null, "accent": "#f2b86a",
+      "playlist_url": "https://mediaspace.esri.com/playlist/dedicated/238782063/1_d1klj76u/1_wil1gsjv"
+    },
+    {
+      "id": "1", "label": "Season 1", "year": null, "accent": "#c8a5f7",
+      "playlist_url": "https://mediaspace.esri.com/playlist/dedicated/238782063/1_rn8iw7pc/1_0srwgi73"
+    }
+  ]
+}
