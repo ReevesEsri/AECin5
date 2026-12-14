@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "collection_title": "GIS for AEC in 5 min",
+  "seasons": [
+    {
+      "id": "4", "label": "Season 4", "year": "2026", "accent": "#2dd4bf", "source": "preview", "synced_at": null,
+      "playlist_url": "https://mediaspace.esri.com/playlist/dedicated/238782063/1_n2jyd4hg/1_0vr9x3ea",
+      "videos": [
+        {"id":"1_mefgpaj5","title":"Design with Insight: ArcGIS Business Analyst Web App Standard","description":"Amy Triscoli demonstrates how to evaluate project locations and perform location-centered analysis using ArcGIS Business Analyst Web App Standard.","episode":"S4E01","thumbnail":"","url":"https://mediaspace.esri.com/media/t/1_mefgpaj5"},
+        {"id":"1_807x5j3a","title":"Calculate Stationing & Offset in ArcGIS Field Maps","description":"David Reeves demonstrates stationing and offset capture in ArcGIS Field Maps, with Arcade supporting civil construction and geotechnical workflows.","episode":"S4E02","thumbnail":"","url":"https://mediaspace.esri.com/media/t/1_807x5j3a"},
+        {"id":"1_m87djge6","title":"How Indoor Maps Know What Floor You're On","description":"David Reeves explains floor-aware maps in ArcGIS Indoors using facility, level, and vertical order attributes.","episode":"S4E03","thumbnail":"","url":"https://mediaspace.esri.com/media/t/1_m87djge6"},
+        {"id":"1_68ucmm2l","title":"Getting Started with ArcGIS GeoAnalytics for Microsoft Fabric","description":"Run spatial analysis on enterprise data using ArcGIS GeoAnalytics in Microsoft Fabric.","episode":"S4E04","thumbnail":"","url":"https://mediaspace.esri.com/media/t/1_68ucmm2l"},
+        {"id":"1_14tue8zr","title":"AEC Product Ecosystem","description":"Marc Weniger presents a visual guide to Esri core products, supporting products, and developer tools.","episode":"S4E05","thumbnail":"","url":"https://mediaspace.esri.com/media/t/1_14tue8zr"},
+        {"id":"1_7gwg4sw3","title":"ArcGIS Velocity for ArcGIS Online","description":"Use ArcGIS Velocity to restructure nested JSON from a work zone feed into map-ready layers for real-time monitoring.","episode":"S4E06","thumbnail":"","url":"https://mediaspace.esri.com/media/t/1_7gwg4sw3"},
+        {"id":"1_4tuoeeff","title":"AEC Geodatabase Primer","description":"Marc Weniger introduces a geodatabase primer that makes foundational GIS concepts easier to understand.","episode":"S4E07","thumbnail":"","url":"https://mediaspace.esri.com/media/t/1_4tuoeeff"},
+        {"id":"1_0vr9x3ea","title":"Using ArcGIS Living Atlas in Autodesk® Civil 3D®","description":"See how ArcGIS Living Atlas and ArcGIS for AutoCAD bring authoritative imagery, parcels, and environmental context into Civil 3D.","episode":"S4E08","thumbnail":"","url":"https://mediaspace.esri.com/media/t/1_0vr9x3ea"}
+      ]
+    },
+    {
+      "id": "3", "label": "Season 3", "year": null, "accent": "#85a4ff", "source": "preview", "synced_at": null,
+      "playlist_url": "https://mediaspace.esri.com/playlist/dedicated/238782063/1_09b2sppa/1_4fbkhubl",
+      "videos": [
+        {"id":"1_2tea45sl","title":"Floorplans from Point Clouds","description":"David Reeves shows how lidar point clouds can be converted to GIS floorplans with ArcGIS Pro tools.","episode":"S3E01","thumbnail":"","url":"https://mediaspace.esri.com/media/t/1_2tea45sl"},
+        {"id":"1_rvz083uz","title":"Using Arcade FeatureSet Functions in ArcGIS Dashboards","description":"Explore Arcade FeatureSet functions for building richer ArcGIS Dashboards.","episode":"S3E02","thumbnail":"","url":"https://mediaspace.esri.com/media/t/1_rvz083uz"},
+        {"id":"1_4s5exrtx","title":"Cut Fill Geoprocessing Tool","description":"Explore cut-and-fill analysis with geoprocessing tools for AEC workflows.","episode":"S3E03","thumbnail":"","url":"https://mediaspace.esri.com/media/t/1_4s5exrtx"},
+        {"id":"1_rqcleyty","title":"Imagery Data Discovery in ArcGIS","description":"Learn approaches for discovering imagery data in ArcGIS for AEC analysis.","episode":"S3E04","thumbnail":"","url":"https://mediaspace.esri.com/media/t/1_rqcleyty"}
+      ]
+    },
+    {
+      "id": "2", "label": "Season 2", "year": null, "accent": "#f2b86a", "source": "preview", "synced_at": null,
+      "playlist_url": "https://mediaspace.esri.com/playlist/dedicated/238782063/1_d1klj76u/1_wil1gsjv",
+      "videos": [
+        {"id":"1_4jldeprp","title":"Prepare AEC Projects with Data Engineering","description":"Use ArcGIS Pro Data Engineering tools to clean, construct, integrate, and format project data.","episode":"S2E1","thumbnail":"","url":"https://mediaspace.esri.com/media/t/1_4jldeprp"},
+        {"id":"1_kpwecq3y","title":"Esri Academy","description":"An introduction to Esri Academy learning resources.","episode":"S2E2","thumbnail":"","url":"https://mediaspace.esri.com/media/t/1_kpwecq3y"},
+        {"id":"1_vn6hkbli","title":"Project Workflows","description":"Explore GIS project workflows for architecture, engineering, and construction.","episode":"S2E4","thumbnail":"","url":"https://mediaspace.esri.com/media/t/1_vn6hkbli"},
+        {"id":"1_wil1gsjv","title":"Digitize AEC Field Operations","description":"See ways to digitize field operations in AEC projects.","episode":"S2E5","thumbnail":"","url":"https://mediaspace.esri.com/media/t/1_wil1gsjv"}
+      ]
+    },
+    {
+      "id": "1", "label": "Season 1", "year": null, "accent": "#c8a5f7", "source": "preview", "synced_at": null,
+      "playlist_url": "https://mediaspace.esri.com/playlist/dedicated/238782063/1_rn8iw7pc/1_0srwgi73",
+      "videos": [
+        {"id":"1_y8dwmwb4","title":"Intro Session","description":"An introduction to GIS for AEC in 5 min.","episode":"S1E1","thumbnail":"","url":"https://mediaspace.esri.com/media/t/1_y8dwmwb4"},
+        {"id":"1_0srwgi73","title":"Workforce Development Planning","description":"Marc Weniger explains how to plan workforce development with a user persona matrix.","episode":"S1E14","thumbnail":"","url":"https://mediaspace.esri.com/media/t/1_0srwgi73"}
+      ]
+    }
+  ]
+}
