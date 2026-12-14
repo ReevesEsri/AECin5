@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b2134">
+  <title>All Seasons | GIS for AEC in 5 min</title>
+  <link rel="stylesheet" href="./all-seasons.css">
+  <script type="module" src="./all-seasons.js"></script>
+</head>
+<body>
+  <header class="hero" id="site-header">
+    <div class="hero-inner">
+      <a class="brand" href="./index.html">◇ &nbsp; GIS FOR AEC</a>
+      <span class="series">THE 5-MINUTE SERIES</span>
+      <div class="kicker">THE VIDEO COLLECTION</div>
+      <h1>Big ideas.<br><span>Five minutes.</span></h1>
+      <p>Practical GIS techniques, integrations, and ideas for architecture, engineering, and construction.</p>
+      <nav class="site-nav" aria-label="Video gallery navigation" id="season-nav">
+        <a href="./index.html?season=4">Season 4</a>
+        <a href="./index.html?season=3">Season 3</a>
+        <a href="./index.html?season=2">Season 2</a>
+        <a href="./index.html?season=1">Season 1</a>
+        <a href="./all-seasons.html" aria-current="page">All Seasons</a>
+      </nav>
+    </div>
+  </header>
+  <main class="library" id="main-content">
+    <div class="section-kicker">VIDEO LIBRARY <span class="rule"></span></div>
+    <div class="heading-row">
+      <div>
+        <h2>All Seasons</h2>
+        <p class="subhead">Search episodes from every season in one gallery.</p>
+      </div>
+      <div class="count-card"><strong id="episode-count">—</strong><span id="episode-count-label">EPISODES SHOWN</span></div>
+    </div>
+    <div class="toolbar">
+      <label class="search-box" for="search"><span aria-hidden="true">⌕</span>
+        <input id="search" type="search" autocomplete="off" placeholder="Search episodes, topics, tools…" aria-label="Search all seasons" aria-controls="video-grid">
+      </label>
+      <label class="filter" for="season-filter">Season
+        <select id="season-filter" aria-controls="video-grid"><option value="all">All seasons</option></select>
+      </label>
+      <button class="reset" id="clear" type="button">Clear filters</button>
+    </div>
+    <div id="status" class="status" role="status" aria-live="polite">Loading episodes…</div>
+    <div id="catalog-notice" class="notice" hidden></div>
+    <div id="video-grid" class="video-grid" aria-label="Episode results"></div>
+  </main>
+  <footer class="footer"><span>◇ GIS for AEC in 5 min &nbsp; / &nbsp; All Seasons</span><span>Video content via Esri MediaSpace</span></footer>
+  <dialog id="player" class="player" aria-label="Episode player">
+    <div class="player-bar"><strong id="player-title"></strong><button id="close-player" type="button" aria-label="Close video">✕</button></div>
+    <div id="player-frame" class="player-frame"></div>
+    <p class="player-help">If the video does not play here, <a id="player-original" target="_blank" rel="noopener noreferrer">open it on Esri MediaSpace ↗</a>.</p>
+  </dialog>
+</body>
+</html>
