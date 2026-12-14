@@ -7,25 +7,27 @@
   <title>All Seasons | GIS for AEC in 5 min</title>
   <link rel="stylesheet" href="./all-seasons.css">
   <script type="module" src="./all-seasons.js"></script>
+  <script src="./idea-submit.js" defer></script>
 </head>
 <body>
   <header class="hero" id="site-header">
     <div class="hero-inner">
-      <a class="brand" href="./index.html">◇ &nbsp; GIS FOR AEC</a>
+      <a class="brand" href="./all-seasons.html">◇ &nbsp; GIS FOR AEC</a>
       <span class="series">THE 5-MINUTE SERIES</span>
       <div class="kicker">THE VIDEO COLLECTION</div>
       <h1>Big ideas.<br><span>Five minutes.</span></h1>
       <p>Practical GIS techniques, integrations, and ideas for architecture, engineering, and construction.</p>
       <nav class="site-nav" aria-label="Video gallery navigation" id="season-nav">
+        <a href="./all-seasons.html" aria-current="page">All Seasons</a>
         <a href="./index.html?season=4">Season 4</a>
         <a href="./index.html?season=3">Season 3</a>
         <a href="./index.html?season=2">Season 2</a>
         <a href="./index.html?season=1">Season 1</a>
-        <a href="./all-seasons.html" aria-current="page">All Seasons</a>
       </nav>
     </div>
   </header>
   <main class="library" id="main-content">
+    <nav class="embed-nav" id="embed-nav" aria-label="Browse video galleries" hidden></nav>
     <div class="section-kicker">VIDEO LIBRARY <span class="rule"></span></div>
     <div class="heading-row">
       <div>
@@ -43,6 +45,11 @@
       </label>
       <button class="reset" id="clear" type="button">Clear filters</button>
     </div>
+    <aside class="idea-callout" aria-label="Suggest an AEC in 5 video">
+      <div><strong>Got an idea for an AEC in 5 video?</strong><p>Help shape a future five-minute GIS episode. Public suggestions are welcome.</p></div>
+      <a class="idea-cta-link" data-idea-link hidden target="_blank" rel="noopener noreferrer">Submit a video idea ↗</a>
+      <span class="idea-cta-pending" data-idea-pending>Idea submission form coming soon</span>
+    </aside>
     <div id="status" class="status" role="status" aria-live="polite">Loading episodes…</div>
     <div id="catalog-notice" class="notice" hidden></div>
     <div id="video-grid" class="video-grid" aria-label="Episode results"></div>

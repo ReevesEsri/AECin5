@@ -1,9 +1,8 @@
 (() => {
   'use strict';
   const DATA_URL = 'data/catalog.json';
-  const SEASON_IDS = ['4', '3', '2', '1'];
   const qs = new URLSearchParams(window.location.search);
-  const initialId = SEASON_IDS.includes(qs.get('season')) ? qs.get('season') : '4';
+  const initialId = qs.get('season') || '4';
   const embed = qs.get('embed') === '1';
   const el = (id) => document.getElementById(id);
   const state = { seasons: [], active: initialId, search: '' };
@@ -102,6 +101,21 @@
     grid.append(fragment);
     el('empty-state').hidden = filtered.length !== 0;
     const nav = el('season-nav'); nav.replaceChildren();
+    const embedNav = el('embed-nav');
+    embedNav.replaceChildren();
+    if (embed) {
+      embedNav.hidden = false;
+      const allLink = element('a', { href: './all-seasons.html?embed=1' }, 'All Seasons');
+      embedNav.append(allLink);
+      state.seasons.forEach((s) => {
+        const link = element('a', { href: `./index.html?season=${encodeURIComponent(String(s.id))}&embed=1` }, s.label);
+        if (String(s.id) === state.active) link.setAttribute('aria-current', 'page');
+        embedNav.append(link);
+      });
+    }
+    // One visible All Seasons tab next to the original season tabs.
+    const allTab = element('a', { className: 'season-tab', href: embed ? './all-seasons.html?embed=1' : './all-seasons.html' }, 'All Seasons');
+    nav.append(allTab);
     state.seasons.forEach((s) => {
       const tab = element('button', { type: 'button', className: 'season-tab' });
       tab.append(document.createTextNode(s.label));
@@ -131,8 +145,15 @@
       const res = await fetch(DATA_URL, { cache: 'no-store' });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
-      if (!Array.isArray(data.seasons) || data.seasons.length !== 4) throw new Error('Unexpected catalog format');
+      if (!Array.isArray(data.seasons) || !data.seasons.length) throw new Error('Unexpected catalog format');
       state.seasons = data.seasons;
+      if (!season()) {
+        // An unavailable season must not show another season under the wrong URL.
+        const next = new URL('./all-seasons.html', location.href);
+        if (embed) next.searchParams.set('embed', '1');
+        location.replace(next.href);
+        return;
+      }
       render();
     } catch (err) {
       const message = el('status-banner'); message.hidden = false;

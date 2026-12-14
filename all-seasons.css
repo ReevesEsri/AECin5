@@ -66,3 +66,19 @@ h2 { font-size:clamp(28px,4vw,42px); margin:0; letter-spacing:-.04em; }
 .embedded .library { padding-top:26px; }
 @media(max-width:900px) { .video-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media(max-width:620px) { .video-grid { grid-template-columns:1fr; gap:16px; } .heading-row { align-items:start; } .hero-inner { padding:26px 5%; } .library { padding:30px 5%; } .count-card { min-width:90px; } .filter { flex:1; } .filter select { flex:1; } .footer { flex-direction:column; } }
+
+/* Public call to action; keep it in the embed because the hero is hidden there. */
+.idea-callout{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;background:#e4f4f2;border:1px solid #a4d9d1;border-left:5px solid #16a697;border-radius:10px;padding:17px 21px;margin:0 0 22px}
+.idea-callout strong{font-size:15px;color:#0b464c}
+.idea-callout p{font-size:13px;line-height:1.5;color:#3c6268;margin:5px 0 0}
+.idea-cta-link,.idea-cta-pending{font-size:12px;font-weight:800;padding:12px 15px;border-radius:7px}
+.idea-cta-link{background:#08766d;color:#fff;text-decoration:none}
+.idea-cta-link:hover{background:#065d57}
+.idea-cta-pending{background:#d4e7e5;color:#486d70}
+
+.embed-nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:23px}
+.embed-nav a{padding:8px 12px;border:1px solid #b4d7d7;border-radius:7px;color:#116c70;background:#fff;text-decoration:none;font-size:12px;font-weight:750}
+.embed-nav a[aria-current="page"]{background:#0b766e;color:#fff;border-color:#0b766e}
+.embed-nav a:hover{border-color:#08766d}
+
+.embed-nav[hidden], [data-idea-link][hidden], [data-idea-pending][hidden]{display:none!important}

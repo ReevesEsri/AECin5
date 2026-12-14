@@ -6,8 +6,22 @@
   <meta name="theme-color" content="#081b2f">
   <meta name="description" content="Explore GIS for AEC in 5 min episodes, grouped by season.">
   <title>GIS for AEC in 5 min | Video Library</title>
+  <!-- Preserve every legacy ?season=N URL; use All Seasons for bare /AECin5/. -->
+  <script>
+    (() => {
+      const query = new URLSearchParams(location.search);
+      if (!/^[1-9]\d*$/.test(query.get('season') || '')) {
+        query.delete('season');
+        const destination = new URL('./all-seasons.html', location.href);
+        destination.search = query.toString();
+        destination.hash = location.hash;
+        location.replace(destination.href);
+      }
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
+  <script src="idea-submit.js" defer></script>
 </head>
 <body>
   <main class="app-shell">
@@ -20,8 +34,14 @@
       <nav class="season-nav" id="season-nav" aria-label="Select season"></nav>
     </header>
     <section class="catalog" aria-labelledby="section-title">
+      <nav class="embed-nav" id="embed-nav" aria-label="Browse video galleries" hidden></nav>
       <div class="section-head"><div><div class="section-overline" id="season-caption">VIDEO LIBRARY <span class="line"></span></div><h2 id="section-title">Season 4 <span class="year-marker">2026</span></h2><p id="section-subtitle" class="section-subtitle">Explore the episode collection.</p></div><div class="count-block"><span class="count-number" id="episode-count">—</span><span class="count-label">EPISODES SHOWN</span></div></div>
       <div class="toolbar"><label class="search-box"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="10.8" cy="10.8" r="6.8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="sr-only">Search episodes</span><input id="search" type="search" placeholder="Search episodes, topics, tools…" autocomplete="off"></label><a id="playlist-link" class="playlist-button" href="#" target="_blank" rel="noopener noreferrer">Original playlist <span aria-hidden="true">↗</span></a></div>
+      <aside class="idea-callout" aria-label="Suggest an AEC in 5 video">
+        <div><strong>Got an idea for an AEC in 5 video?</strong><p>Help shape a future five-minute GIS episode. Public suggestions are welcome.</p></div>
+        <a class="idea-cta-link" data-idea-link hidden target="_blank" rel="noopener noreferrer">Submit a video idea ↗</a>
+        <span class="idea-cta-pending" data-idea-pending>Idea submission form coming soon</span>
+      </aside>
       <div id="status-banner" class="status-banner" role="status" hidden></div>
       <div id="video-grid" class="video-grid" aria-live="polite"></div>
       <div id="empty-state" class="empty-state" hidden><span class="empty-symbol">◎</span><h3>Nothing matches that search</h3><p>Try another topic or clear your search.</p></div>

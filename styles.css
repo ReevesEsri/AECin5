@@ -11,3 +11,20 @@ body.embed-mode{background:#f4f7f8}.embed-mode .app-shell{min-height:0;box-shado
 @media(max-width:680px){.video-dialog{width:98vw}.dialog-heading{padding:14px}.dialog-footer{flex-direction:column;align-items:flex-start;padding:15px}}
 
 .thumb-fallback{flex-direction:column;gap:15px;padding:40px 24px 20px;text-align:center}.thumb-title{position:relative;color:#f3fffd;font:800 clamp(11px,1.4vw,16px)/1.4 Manrope,Arial,sans-serif;max-width:94%;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-shadow:0 2px 6px #0005}.thumb-fallback .thumb-monogram{font-size:clamp(23px,3vw,37px)}
+
+/* Shared video-idea invitation, visible both in standalone galleries and embeds. */
+.season-nav a.season-tab{display:flex;align-items:center;justify-content:center;text-decoration:none}
+.idea-callout{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap;background:#e4f4f2;border:1px solid #a4d9d1;border-left:5px solid #16a697;border-radius:10px;padding:17px 21px;margin:0 0 22px}
+.idea-callout strong{font-size:15px;color:#0b464c}
+.idea-callout p{font-size:13px;line-height:1.5;color:#3c6268;margin:5px 0 0}
+.idea-cta-link,.idea-cta-pending{font-size:12px;font-weight:800;padding:12px 15px;border-radius:7px;white-space:normal}
+.idea-cta-link{background:#08766d;color:#fff;text-decoration:none}
+.idea-cta-link:hover{background:#065d57}
+.idea-cta-pending{background:#d4e7e5;color:#486d70}
+
+.embed-nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:23px}
+.embed-nav a{display:inline-block;padding:8px 12px;border:1px solid #b4d7d7;border-radius:7px;color:#116c70;background:#fff;text-decoration:none;font-size:12px;font-weight:750}
+.embed-nav a[aria-current="page"]{background:#0b766e;color:#fff;border-color:#0b766e}
+.embed-nav a:hover{border-color:#08766d}
+
+.embed-nav[hidden], [data-idea-link][hidden], [data-idea-pending][hidden]{display:none!important}

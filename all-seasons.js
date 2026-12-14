@@ -158,7 +158,11 @@ function closePlayer() {
 async function start() {
   const params = new URLSearchParams(location.search);
   const embedded = params.get('embed') === '1';
-  if (embedded) document.body.classList.add('embedded');
+  if (embedded) {
+    document.body.classList.add('embedded');
+    const nav = $('embed-nav');
+    nav.hidden = false;
+  }
   $('search').addEventListener('input', update);
   $('season-filter').addEventListener('change', update);
   $('clear').addEventListener('click', () => {
@@ -181,6 +185,35 @@ async function start() {
     const catalog = await resp.json();
     allEpisodes = collectEpisodes(catalog);
     seasons = Array.isArray(catalog.seasons) ? catalog.seasons : [];
+    // Use the catalog as the source of truth, so future seasons gain navigation.
+    if (!embedded) {
+      const nav = $('season-nav');
+      nav.replaceChildren();
+      const allLink = make('a', '', 'All Seasons');
+      allLink.href = './all-seasons.html';
+      allLink.setAttribute('aria-current', 'page');
+      nav.append(allLink);
+      for (const item of seasons) {
+        if (!item || !item.id) continue;
+        const link = make('a', '', item.label || `Season ${item.id}`);
+        link.href = `./index.html?season=${encodeURIComponent(String(item.id))}`;
+        nav.append(link);
+      }
+    }
+    if (embedded) {
+      const nav = $('embed-nav');
+      nav.replaceChildren();
+      const allLink = make('a', '', 'All Seasons');
+      allLink.href = './all-seasons.html?embed=1';
+      allLink.setAttribute('aria-current', 'page');
+      nav.append(allLink);
+      for (const item of seasons) {
+        if (!item || !item.id) continue;
+        const link = make('a', '', item.label || `Season ${item.id}`);
+        link.href = `./index.html?season=${encodeURIComponent(String(item.id))}&embed=1`;
+        nav.append(link);
+      }
+    }
     for (const season of seasons) {
       if (!season || !season.id) continue;
       const opt = document.createElement('option');
