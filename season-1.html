@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#081b2f">
+<meta name="description" content="GIS for AEC in 5 min, Season 1 (2023): fourteen five-minute episodes for architecture, engineering, and construction.">
+<title>Season 1 (2023) | GIS for AEC in 5 min</title>
+<style>
+:root{--navy:#081b2f;--navy2:#102a3e;--ink:#172b3a;--muted:#5f7380;--aqua:#2dd4bf;--aqua-d:#0b786e;--border:#dfe8eb;--bg:#f4f7f8;--card:#fff;
+--t-plan:#85a4ff;--t-field:#2dd4bf;--t-data:#f2b86a;--t-learn:#c8a5f7;font-family:'DM Sans',Segoe UI,Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink)}a{color:inherit}
+.h{font-family:Manrope,'Segoe UI',Arial,sans-serif}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,56px)}
+/* sections */
+section{padding:42px 0 0}main>section:first-child{padding-top:28px}
+.over{font-size:11px;font-weight:800;color:#328f8b;letter-spacing:.2em;display:flex;align-items:center;gap:14px}
+.over:after{content:'';height:1px;background:#b8d5d4;width:50px}
+h2{font:800 clamp(24px,3vw,34px)/1.25 Manrope,'Segoe UI',Arial,sans-serif;letter-spacing:-.04em;margin:6px 0 18px}
+/* players */
+.stage{position:relative;aspect-ratio:16/9;background:var(--navy)}
+.stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px;color:var(--muted)}
+.code{font:800 11px Manrope,Arial,sans-serif;letter-spacing:.08em;background:#dff5ee;color:var(--aqua-d);border-radius:4px;padding:5px 8px}
+.track{font-size:11px;font-weight:700;border-radius:20px;padding:4px 10px;background:color-mix(in srgb,var(--tc) 22%,#fff);color:var(--ink);border:1px solid color-mix(in srgb,var(--tc) 55%,#fff)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.btn{font:800 12px 'DM Sans',Arial,sans-serif;border-radius:8px;padding:11px 16px;cursor:pointer;text-decoration:none;border:1px solid #c1dedb;background:#fff;color:#126f6d}
+.btn.primary{background:var(--navy);color:#fff;border-color:var(--navy)}
+.btn:hover{border-color:var(--aqua)}
+/* thumbs */
+.thumb{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:radial-gradient(circle at 80% 10%,#1b5664,transparent 60%),linear-gradient(130deg,#0b2134,#143a4e);color:#fff;overflow:hidden}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.thumb .mono{position:absolute;left:18px;top:14px;font:800 20px Manrope,Arial,sans-serif;letter-spacing:-.06em;color:#d4ffff}
+.thumb .mono span{color:var(--aqua)}
+.thumb .tt{position:absolute;left:18px;right:18px;bottom:16px;text-align:start;font:700 14px/1.3 Manrope,Arial,sans-serif;color:#e9fbff}
+.thumb.has-img .mono,.thumb.has-img .tt{display:none}
+.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:#ffffffe6;color:var(--navy);display:grid;place-items:center;box-shadow:0 6px 24px #0006;transition:.2s}
+.thumb:hover .play{transform:translate(-50%,-50%) scale(1.08);background:var(--aqua)}
+.dur{position:absolute;right:10px;bottom:10px;background:#000b;color:#fff;font-size:11px;font-weight:700;border-radius:4px;padding:3px 6px}
+/* tracks */
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:20px}
+.chip{font:700 12px 'DM Sans',Arial,sans-serif;border:1px solid var(--border);background:#fff;border-radius:30px;padding:9px 14px;cursor:pointer;color:var(--ink);display:flex;gap:8px;align-items:center}
+.chip i{width:9px;height:9px;border-radius:50%;background:var(--tc,var(--navy))}
+.chip[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+/* episodes */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.ep{background:#fff;border:1px solid var(--border);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:.2s}
+.ep:hover{box-shadow:0 10px 30px #081b2f14;transform:translateY(-2px)}
+.ep .tbox{position:relative;aspect-ratio:16/9}
+.ep .b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:9px;flex:1}
+.ep h3{font:800 16px/1.3 Manrope,'Segoe UI',Arial,sans-serif;margin:0;letter-spacing:-.02em}
+.ep p{margin:0;font-size:13px;line-height:1.6;color:var(--muted)}
+.ep .who{font-size:12px;color:var(--ink);font-weight:600}
+.ep .actions{padding-top:4px}
+.empty{padding:30px;text-align:center;color:var(--muted)}
+/* footer */
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:28px 0 36px;font-size:12px;color:var(--muted)}
+.foot a{color:#126f6d;font-weight:800;text-decoration:none}
+/* dialog */
+dialog{border:0;padding:0;border-radius:14px;width:min(960px,94vw);background:var(--navy);color:#fff}
+dialog::backdrop{background:#03101cd0}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 18px}
+.dh h3{margin:0;font:800 16px Manrope,Arial,sans-serif}
+.x{background:none;border:0;color:#fff;font-size:28px;cursor:pointer;line-height:1}
+.df{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 18px;font-size:12px;color:#a7bfc8}
+.df a{color:var(--aqua);font-weight:800;text-decoration:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* responsive */
+</style>
+</head>
+<body>
+<main class="wrap">
+  <section aria-label="Season 1 episodes">
+    <div class="chips" id="chips" role="group" aria-label="Filter by track"></div>
+    <div class="grid" id="grid" aria-live="polite"></div>
+    <div class="empty" id="empty" hidden>No episodes in this track yet.</div>
+  </section>
+
+  <footer class="foot">
+    <span>◈ GIS for AEC in 5 min · Season 1 (2023) · Video content via Esri MediaSpace</span>
+    <span><a id="playlist" href="https://mediaspace.esri.com/playlist/dedicated/238782063/1_rn8iw7pc/1_0srwgi73" target="_blank" rel="noopener noreferrer">Season 1 playlist ↗</a> &nbsp;·&nbsp; <a href="./all-seasons.html" target="_top">All seasons ↗</a></span>
+  </footer>
+</main>
+
+<dialog id="dlg" aria-labelledby="dlg-t">
+  <div class="dh"><h3 id="dlg-t"></h3><button class="x" id="dlg-x" aria-label="Close video">×</button></div>
+  <div class="stage"><iframe id="dlg-f" title="Video player" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+  <div class="df"><span>If playback is restricted, open the video on MediaSpace.</span><a id="dlg-s" target="_blank" rel="noopener noreferrer" href="#">Open on Esri MediaSpace ↗</a></div>
+</dialog>
+
+<script>
+(() => {
+  'use strict';
+  const SEASON_ID = '1';
+  const PARTNER_ID = '3057483'; // Esri MediaSpace (Kaltura) partner ID used for thumbnails; falls back to the branded tile if blocked.
+
+  // Season-1-only extras layered on top of data/catalog.json (the catalog stays the single source for titles, descriptions, links).
+  const TRACKS = {
+    reality: { name: '3D, BIM & Reality Capture', color: 'var(--t-field)' },
+    facility: { name: 'Field & Facilities', color: 'var(--t-data)' },
+    plan: { name: 'Planning & Project Delivery', color: 'var(--t-plan)' },
+    learn: { name: 'Getting Started', color: 'var(--t-learn)' }
+  };
+  const EXTRAS = {
+    S1E1: { track: 'learn', duration: '2:53' },
+    S1E2: { track: 'facility', duration: '5:05' },
+    S1E3: { track: 'facility', duration: '5:34' },
+    S1E4: { track: 'plan', duration: '2:41' },
+    S1E5: { track: 'reality', duration: '5:41' },
+    S1E6: { track: 'reality', duration: '4:41' },
+    S1E7: { track: 'reality', duration: '6:26' },
+    S1E8: { track: 'plan', duration: '4:27' },
+    S1E9: { track: 'plan', duration: '5:16' },
+    S1E10: { track: 'plan', duration: '6:14' },
+    S1E11: { track: 'learn', duration: '4:32', presenter: 'Marc Weniger' },
+    S1E12: { track: 'reality', duration: '5:00' },
+    S1E13: { track: 'reality', duration: '5:32', presenter: 'Renia Kagkou' },
+    S1E14: { track: 'learn', duration: '4:02', presenter: 'Marc Weniger' }
+  };
+
+  const $ = (id) => document.getElementById(id);
+  const mk = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text !== undefined) n.textContent = text; return n; };
+  const state = { videos: [], filter: 'all' };
+  const embedUrl = (id) => `https://mediaspace.esri.com/embed/secure/iframe/entryId/${encodeURIComponent(id)}`;
+  const pageUrl = (v) => { try { const u = new URL(v.url); if (u.protocol === 'https:' && u.hostname === 'mediaspace.esri.com') return u.href; } catch {} return `https://mediaspace.esri.com/media/t/${encodeURIComponent(v.id)}`; };
+  const thumbUrl = (v) => { try { if (v.thumbnail) { const u = new URL(v.thumbnail); if (u.protocol === 'https:') return u.href; } } catch {} return `https://cdnapisec.kaltura.com/p/${PARTNER_ID}/thumbnail/entry_id/${encodeURIComponent(v.id)}/width/640/type/1`; };
+  
+  function thumb(v, label) {
+    const b = mk('button', 'thumb'); b.type = 'button'; b.setAttribute('aria-label', `Play ${label}`);
+    const mono = mk('span', 'mono'); mono.append('AEC '); mono.append(mk('span', '', '/ 5'));
+    b.append(mono, mk('span', 'tt', v.title));
+    const img = new Image(); img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
+    img.addEventListener('load', () => { if (img.naturalWidth > 1) { b.prepend(img); b.classList.add('has-img'); } }, { once: true });
+    img.src = thumbUrl(v);
+    const p = mk('span', 'play'); p.setAttribute('aria-hidden', 'true');
+    p.innerHTML = '<svg width="20" height="22" viewBox="0 0 19 21" fill="currentColor"><path d="M1.5 1.2a1.4 1.4 0 0 1 1.5.1l14 8.2a1.2 1.2 0 0 1 0 2l-14 8.2a1.4 1.4 0 0 1-2.1-1.2V2.4a1.4 1.4 0 0 1 .6-1.2Z"/></svg>';
+    b.append(p);
+    if (v.x.duration) b.append(mk('span', 'dur', v.x.duration));
+    return b;
+  }
+  function trackTag(v) { const t = TRACKS[v.x.track]; if (!t) return null; const s = mk('span', 'track', t.name); s.style.setProperty('--tc', t.color); return s; }
+  function meta(v) {
+    const m = mk('div', 'meta'); m.append(mk('span', 'code', v.episode));
+    const t = trackTag(v); if (t) m.append(t);
+    if (v.x.duration) m.append(mk('span', '', `${v.x.duration} min`));
+    return m;
+  }
+  function actions(v) {
+    const a = mk('div', 'actions');
+    const w = mk('button', 'btn primary', 'Watch episode ▶'); w.type = 'button'; w.addEventListener('click', () => play(v));
+    const o = mk('a', 'btn', 'MediaSpace ↗'); o.href = pageUrl(v); o.target = '_blank'; o.rel = 'noopener noreferrer';
+    a.append(w, o); return a;
+  }
+  function play(v) {
+    $('dlg-t').textContent = `${v.episode} · ${v.title}`;
+    $('dlg-f').src = embedUrl(v.id); $('dlg-s').href = pageUrl(v);
+    const d = $('dlg'); if (d.showModal) d.showModal(); else d.setAttribute('open', '');
+  }
+
+  function renderTracks() {
+    const chip = (key, label, color) => { const b = mk('button', 'chip'); b.type = 'button'; if (color) { const i = mk('i'); b.style.setProperty('--tc', color); b.append(i); } b.append(label); b.setAttribute('aria-pressed', String(state.filter === key)); b.addEventListener('click', () => { state.filter = key; renderTracks(); renderGrid(); }); return b; };
+    $('chips').replaceChildren(chip('all', `All episodes (${state.videos.length})`), ...Object.entries(TRACKS).map(([k, t]) => chip(k, t.name, t.color)));
+  }
+  function renderGrid() {
+    const list = state.videos.filter((v) => state.filter === 'all' || v.x.track === state.filter);
+    $('grid').replaceChildren(...list.map((v) => {
+      const c = mk('article', 'ep'); const box = mk('div', 'tbox'); const t = thumb(v, v.title); t.addEventListener('click', () => play(v)); box.append(t);
+      const b = mk('div', 'b'); b.append(meta(v), mk('h3', '', v.title), mk('p', '', v.description));
+      if (v.x.presenter) b.append(mk('div', 'who', v.x.presenter));
+      b.append(actions(v)); c.append(box, b); return c;
+    }));
+    $('empty').hidden = list.length > 0;
+  }
+  async function init() {
+    $('dlg-x').addEventListener('click', () => $('dlg').close());
+    $('dlg').addEventListener('click', (e) => { if (e.target === $('dlg')) $('dlg').close(); });
+    $('dlg').addEventListener('close', () => $('dlg-f').removeAttribute('src'));
+    try {
+      const r = await fetch('./data/catalog.json', { cache: 'no-store' }); if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      const s = ((await r.json()).seasons || []).find((x) => String(x.id) === SEASON_ID);
+      if (!s) throw new Error('Season 1 not found in catalog');
+      state.videos = (s.videos || []).slice().sort((a, b) => String(a.episode).localeCompare(String(b.episode), undefined, { numeric: true })).map((v) => ({ ...v, x: EXTRAS[v.episode] || {} }));
+      renderTracks(); renderGrid();
+    } catch (e) { $('grid').replaceChildren(mk('p', 'empty', 'Could not load the Season 1 episodes. Please refresh the page. (' + e.message + ')')); }
+  }
+  init();
+})();
+</script>
+</body>
+</html>
